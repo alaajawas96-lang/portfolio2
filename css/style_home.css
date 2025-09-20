@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+     background: linear-gradient(290deg,rgb(0, 0, 0),#552818 );  
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    padding:0 40px;
+    font-family: sans-serif;
+    color: #fff;
+}
+header{
+    height: 12%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+h2{
+    margin-left: 25PX;
+}
+span{
+   color: #e24a12; 
+}
+.color h3{
+   color: #e24a12;
+   display: inline-block;
+   font-family:Verdana, Geneva, Tahoma, sans-serif;  
+}
+header nav ul li{
+    display: inline-block;
+    padding: 25px;
+}
+header nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 20px;
+    transition: 0.7s;
+}
+header nav ul li a:hover{
+    color: #e24a12;
+    transform: scale(1.4);
+}
+.container{
+    height: 88%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}h1{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+}pre{
+    font-size: 15px;
+    font-family: sans-serif;
+}
+.container main{
+   
+    padding-left: 80px;
+    flex-basis: 50%;
+}
+.container main h1{
+    font-size: 50px;
+}
+.container main p{
+    font-size: 12px;
+    line-height: 18px;
+}
+.container main button{
+    width: 30%;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid #fff;
+    margin-top: 20px;
+    font-weight: 600;
+    transition: 0.5s;
+}
+.container main button:hover{
+    background-color: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+}
+aside{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.container aside{
+    flex-basis: 40%;
+}
+.card{
+    background-image:url('../image/aaj4.jpg') ;
+    box-shadow:0 0 10px 3px#e24a12;
+    margin-bottom: 50px;
+    width:300px;
+    height: 300px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    border: 4px solid rgb(177, 176, 176);
+    transition: 0.9s ;
+}.card:hover{
+    box-shadow:0 0 50px 3px #e24a12;
+}
+.card:hover{
+   transform: scale(1.2) translatey(-50px);
+}button a{
+    text-decoration: none;
+    color:black;
+}
+ @media (max-width: 768px) {
+    header {
+       display: none;
+    }
+
+     .container {
+        flex-direction: column;  
+        text-align: center;
+      
+    }  
+
+     main {
+        text-align: center;
+        padding: 150px 0 0 0; 
+    }
+    pre {
+        white-space: pre-line;
+    }
+
+    .card {
+        display: none;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    
+
+    header nav ul li a {
+        font-size: 18px;
+    }
+
+    .card {
+       display: none;
+    }
+}

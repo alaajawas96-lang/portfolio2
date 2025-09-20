@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+     background: linear-gradient(290deg,rgb(0, 0, 0),#552818 );  
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    padding:0 40px;
+    font-family: sans-serif ;
+    color: #fff;
+}
+.header{
+   
+    height: 13%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ .header h2{
+    color: #ffffff;
+    font-size: 25px;
+    margin-left: 25PX;
+}
+span{
+   color: #e24a12; 
+
+}
+.header nav ul li{
+    display: inline-block;
+    padding: 25px;
+}
+.header nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 20px;
+    transition: 0.7s;
+}
+.header nav ul li a:hover{
+    color: #e24a12;
+    transform: scale(1.4);
+}
+.main{
+    height: 75%;
+    width: 100%;
+    margin-top: 60px;
+     display: flex;
+    justify-content: center !important;
+}
+
+ .form{
+    display: flex;
+    justify-content: center !important;
+    align-items: center;
+    margin: 60px;
+    border: 2px solid #644e39;
+    border-radius: 10px;
+    width: 450px;
+    height: 60%;
+    backdrop-filter: blur(1000000px);
+ }
+.form h2{
+    margin:26px 0;
+    text-align: center;
+    color: #fff;
+}
+input{
+    width: 370px;
+    height: 35px;
+    background-color:transparent;
+    border-radius: 40px;
+    border: 6px sloid white;
+    margin-bottom: 15px;
+    padding: 15px;
+    border: 1px solid #ffffff;
+
+}
+input::placeholder{
+    padding:10px;
+    color:beige;
+}
+button{
+    width: 370px;
+    height: 35px;
+    background-color: rgb(176, 133, 133);
+    border-radius: 40px;
+    border: none;
+    outline: none;
+    margin-bottom: 15px;
+    color: azure;
+    font-size: 17pnonex;
+} 
+p{
+    text-align: center;
+    padding:20px;
+    color: #fff;
+
+}
+a{
+    color: #ffffff  !important;
+    
+}
+button:hover{
+    background-color: #fff;
+    color: black;
+}
+@media (max-width: 768px) {
+    body {
+        padding: 0 20px;
+    }
+    .form {
+        width: 100%;
+        height: auto;
+        margin: 30px 0;
+    }
+    input, button {
+        width: 100%;
+    }
+    .header nav ul {
+        display: none; 
+    }
+}
+
+
+    
